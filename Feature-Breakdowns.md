@@ -1,19 +1,33 @@
 # Feature Breakdowns
 
 ```md
-Feature
- └── User Story
-   └── Acceptance Criteria
+Feature Name
+└── Feature Description 
+   └── User Story
+      └── Acceptance Criteria
 ```
 
 ## Core features
-### Tracking of position, with the ability to share this track. (key feature 1)
-### The ability to handle at least 7 tracks being uploaded by 150 users at the same time (key feature 1)
-### Creation of race courses and attached race events. (key feature 2)
-### The ability to create a local instance of the program so that full functionality is available without a greater internet connection. (key feature 3)
-### Race result calculation will be available within the application (key feature 5) 
+
+### [Core Feature #1] Ability to Share the Current Path Taken *(functional feature)*
+Description: Tracking of position, with the ability to share this track with other users and RCs. (key feature 1)
+
+### [Core Feature #2] Server can Handle Moderat Loads *(non-functional feature)*
+Description: The ability to handle at least 7 tracks being uploaded by 150 users at the same time. (key feature 1)
+
+### [Core Feature #3] Ability to Manage Race Course *(functional feature)*
+Description: Creation of race courses and attached race events. (key feature 2)
+
+### [Core Feature #4] Offline Capeabilities *(functional feature)*
+Description: The ability to create a local instance of the program so that full functionality is available without a greater internet connection. (key feature 3)
+
+### [Core Feature #5] Race Results Calculations done Localy *(functional feature)*
+Description: Race result calculations are available within the application (key feature 5) 
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 ## Features
+
 - As a racer, I want to track my trip so that I can later save, view, and share my track. Tracking should be attachable to a race but it is not required. The tracks will all be stored on the local device and uploadable to the greater database. Since many racers can create many tracks and all connect back to the internet at the same time, the system should be able to handle the concurrent uploading of at least 7 tracks from 150 users at the same time. Tracks that are attached to the same race should be visible all together with the race course. 
   - _Acceptance criteria:_
     - As a user I open the app and am immediately able to start tracking a course. 
