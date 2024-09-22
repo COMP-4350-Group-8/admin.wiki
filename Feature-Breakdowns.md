@@ -7,7 +7,7 @@ Feature Name
       └── Acceptance Criteria
 ```
 
-## Core features
+## Core Features
 
 ### [Core Feature #1] Ability to Share the Current Path Taken *(functional feature)*
 Description: Tracking of position, with the ability to share this track with other users and RCs. (key feature 1)
