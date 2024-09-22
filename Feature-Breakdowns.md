@@ -78,5 +78,15 @@ Description: Race result calculations are available within the application (key 
 
 ## Features
 
+### Automatic performance analysis
+Description: The application will calculate how each boat performed on different sections of the race course and provide a visual display of those comparisons
+#### User stories:
+- As a racer, I would like to get information on where I gained upon my competition, and where I lost.
+- As RC I would like to see how each boat's performance compares so that I can make more accurate rating adjustments.    
+  - *Acceptance Criteria*
+    - The application should break the race course into sections of consistent point of sail
+    - for each section, a localized rating calculation should be made
+    - On the screen that allows viewing of all racer tracks, each track should be toggleable to view its performance
+    - If a track is toggled on, sections where it was faster than its average should be green, sections that were "close" to average should be yellow, and sections that it was slow should be red
  
 ***
