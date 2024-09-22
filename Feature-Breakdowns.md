@@ -28,18 +28,18 @@ Feature
 ### [Core Feature #2] Server can Handle Moderate Loads *(non-functional feature)*
 #### Description:
 - Since racers will be able to create multiple tracks while offline, the cloud server needs to handle sudden spikes of user tracks being sent, along with sending racers track updates
-- *Acceptance Criteria:*
-    - Cloud server handles a minimum of 7 tracks uploaded concurrently, by 150 users within 1 minute. 
+#### Acceptance Criteria:
+- Cloud server handles a minimum of 7 tracks uploaded concurrently, by 150 users within 1 minute. 
 <!-- #### User Stories
-- As a user I want to... [wip]
+- As a user, I want to... [wip]
 Tracks that are attached to the same race should be visible all together with the race course.
-The ability to handle at least 7 tracks being uploaded by 150 users at the same time. (key feature 1) -->
+The ability to handle at least 7 tracks being uploaded by 150 users at the same time. -->
 
 ***
 
 ### [Core Feature #3] Ability to Manage Race Course *(functional feature)*
 #### Description:
-- Creation of race courses and attached race events. (key feature 2)
+- Creation of race courses and attached race events.
 #### User Stories:
 - As RC I want to set up races that define a course so that Racers can join and all the joined Racers tracks are visible in one place. Each course will have a start and finish line, as well as waypoints that must be rounded in specific directions and gates that must be passed. Each race course should have a shortest distance that is either measurable or automatically calculated. Several race courses can be grouped into a “Regatta” event. 
   - *Acceptance criteria:*
@@ -60,7 +60,7 @@ The ability to handle at least 7 tracks being uploaded by 150 users at the same 
 
 ### [Core Feature #4] Offline Capabilities *(functional feature)*
 #### Description:
-- The ability to create a local instance of the program so that full functionality is available without a greater internet connection. (key feature 3)
+- The ability to create a local instance of the program so that full functionality is available without a greater internet connection.
 #### User Stories:
 - As RC I want to be able to start an instance of the backend so that if there is no greater internet connection racers can locally share their tracks. Later tracks can be uploaded for wider viewing either by RC or each Racer individually.
   - *Acceptance Criteria:*
@@ -70,7 +70,7 @@ The ability to handle at least 7 tracks being uploaded by 150 users at the same 
 
 ### [Core Feature #5] Ability to See Race Results *(functional feature)*
 #### Description:
-- Race result calculations are available within the application (key feature 5) 
+- Race result calculations are available within the application 
 #### User Stories:
 - As RC I want the application to automatically calculate race results. The program should use the start time, along with the tracked time for a finish line to calculate the corrected time for each boat. The start and end times should both be editable by RC, as well as the handicap used to calculate the time for each boat.
   - *Acceptance Criteria:*
