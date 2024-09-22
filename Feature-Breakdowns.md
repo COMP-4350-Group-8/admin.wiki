@@ -28,7 +28,7 @@ Description: Tracking of position, with the ability to share this track with oth
 
 ***
 
-### [Core Feature #2] Server can Handle Moderat Loads *(non-functional feature)*
+### [Core Feature #2] Server can Handle Moderate Loads *(non-functional feature)*
 Description: The ability to handle at least 7 tracks being uploaded by 150 users at the same time. (key feature 1)
 #### User Stories:
 
@@ -76,18 +76,6 @@ Description: Race result calculations are available within the application (key 
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 ## Features
-
-- As RC I want to set up races that define a course so that Racers can join and all the joined Racers tracks are visible in one place. Each course will have a start and finish line, as well as waypoints that must be rounded in specific directions and gates that must be passed. Each race course should have a shortest distance that is either measurable or automatically calculated. Several race courses can be grouped into a “Regatta” event. 
-  - *Acceptance criteria:*
-    - Racecourse creation should be available through the website. 
-    - Race courses are a set of gates and turning marks that create a course, these can be placed on a map.
-    - Any race course will have a minimum of two gates, defining a start line and finish line
-    - Marks are one of two types, starboard or port roundings displayed in the corresponding green and red.
-    - Each race course will also have a recommended path that also defines the course length. The recommended path will be a series of waypoints.
-    - Once a race course has been created it should be able to be saved for later editing, or duplication
-    - Saved race courses should be publishable for viewing and joining by Racers
-    - Race courses can be selected and grouped into a regatta event which is publishable all at once. 
-
 
  
 ***
