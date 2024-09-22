@@ -1,10 +1,11 @@
 # Feature Breakdowns
 
 ```md
-Feature Name
-└── Feature Description 
-   └── User Story
-      └── Acceptance Criteria
+Feature
+├── Name
+├── Description 
+└── User Stories
+   └── Acceptance Criteria
 ```
 
 ## Core Features
