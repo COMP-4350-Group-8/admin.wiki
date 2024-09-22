@@ -31,10 +31,14 @@ Description: Tracking of position, with the ability to share this track with oth
 ***
 
 ### [Core Feature #2] Server can Handle Moderate Loads *(non-functional feature)*
-Description: <--! Since racers will be able to create multiple tracks while offline, the cloud server needs to handle sudden spikes of user tracks being sent, along with sending racers track updates
-- Cloud server handles a minimum of 7 tracks concurrently uploaded, by 150 users. Tracks that are attached to the same race should be visible all together with the race course.
-The ability to handle at least 7 tracks being uploaded by 150 users at the same time. (key feature 1)
-#### User Stories:
+Description: Since racers will be able to create multiple tracks while offline, the cloud server needs to handle sudden spikes of user tracks being sent, along with sending racers track updates
+#### User Stories
+- As a user I want to... [wip]
+  - *Acceptance Criteria:*
+    - Cloud server handles a minimum of 7 tracks uploaded concurrently, by 150 users within 1 minute. 
+
+<--! Tracks that are attached to the same race should be visible all together with the race course.
+The ability to handle at least 7 tracks being uploaded by 150 users at the same time. (key feature 1) -->
 
 ***
 
