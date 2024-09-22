@@ -13,7 +13,8 @@ Feature
 ### [Core Feature #1] Ability to Share the Current Path Taken *(functional feature)*
 Description: Tracking of position, with the ability to share this track with other users and RCs. (key feature 1)
 #### User Stories:
-- As a racer, I want to track my trip so that I can later save, view, and share my track. Tracking should be attachable to a race but it is not required. The tracks will all be stored on the local device and uploadable to the greater database. Since many racers can create many tracks and all connect back to the internet at the same time, the system should be able to handle the concurrent uploading of at least 7 tracks from 150 users at the same time. Tracks that are attached to the same race should be visible all together with the race course.
+- As a racer, I want to track my trip so that I can later save, view, and share my track.
+<!-- [optional] Tracking should be attachable to a race but it is not required. --> <!-- [UserStory] The tracks will all be stored on the local device and uploadable to the greater database. -->
   - Acceptance criteria:
     - As a user I open the app and am immediately able to start tracking a course. 
     - If I have joined a race that starts close to the time that I start tracking the app will prompt if this track is a part of that race. 
@@ -30,7 +31,9 @@ Description: Tracking of position, with the ability to share this track with oth
 ***
 
 ### [Core Feature #2] Server can Handle Moderate Loads *(non-functional feature)*
-Description: The ability to handle at least 7 tracks being uploaded by 150 users at the same time. (key feature 1)
+Description: <--! Since racers will be able to create multiple tracks while offline, the cloud server needs to handle sudden spikes of user tracks being sent, along with sending racers track updates
+- Cloud server handles a minimum of 7 tracks concurrently uploaded, by 150 users. Tracks that are attached to the same race should be visible all together with the race course.
+The ability to handle at least 7 tracks being uploaded by 150 users at the same time. (key feature 1)
 #### User Stories:
 
 ***
