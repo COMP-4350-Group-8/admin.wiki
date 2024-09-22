@@ -11,10 +11,10 @@ Feature
 ## Core Features
 
 ### [Core Feature #1] Ability to Share the Current Path Taken *(functional feature)*
-Description: Tracking of position, with the ability to share this track with other users and RCs. (key feature 1)
+#### Description:
+- Tracking of position, with the ability to share this track with other users and RCs. <!-- [optional] Tracking should be attachable to a race but it is not required. --> <!-- [UserStory] The tracks will all be stored on the local device and uploadable to the greater database. -->
 #### User Stories:
 - As a racer, I want to track my trip so that I can later save, view, and share my track.
-<!-- [optional] Tracking should be attachable to a race but it is not required. --> <!-- [UserStory] The tracks will all be stored on the local device and uploadable to the greater database. -->
   - Acceptance criteria:
     - As a user I open the app and am immediately able to start tracking a course. 
     - If I have joined a race that starts close to the time that I start tracking the app will prompt if this track is a part of that race. 
@@ -26,8 +26,8 @@ Description: Tracking of position, with the ability to share this track with oth
 ***
 
 ### [Core Feature #2] Server can Handle Moderate Loads *(non-functional feature)*
-Description: Since racers will be able to create multiple tracks while offline, the cloud server needs to handle sudden spikes of user tracks being sent, along with sending racers track updates
-
+#### Description:
+- Since racers will be able to create multiple tracks while offline, the cloud server needs to handle sudden spikes of user tracks being sent, along with sending racers track updates
 - *Acceptance Criteria:*
     - Cloud server handles a minimum of 7 tracks uploaded concurrently, by 150 users within 1 minute. 
 <!-- #### User Stories
@@ -38,7 +38,8 @@ The ability to handle at least 7 tracks being uploaded by 150 users at the same 
 ***
 
 ### [Core Feature #3] Ability to Manage Race Course *(functional feature)*
-Description: Creation of race courses and attached race events. (key feature 2)
+#### Description:
+- Creation of race courses and attached race events. (key feature 2)
 #### User Stories:
 - As RC I want to set up races that define a course so that Racers can join and all the joined Racers tracks are visible in one place. Each course will have a start and finish line, as well as waypoints that must be rounded in specific directions and gates that must be passed. Each race course should have a shortest distance that is either measurable or automatically calculated. Several race courses can be grouped into a “Regatta” event. 
   - *Acceptance criteria:*
@@ -58,7 +59,8 @@ Description: Creation of race courses and attached race events. (key feature 2)
 ***
 
 ### [Core Feature #4] Offline Capabilities *(functional feature)*
-Description: The ability to create a local instance of the program so that full functionality is available without a greater internet connection. (key feature 3)
+#### Description:
+- The ability to create a local instance of the program so that full functionality is available without a greater internet connection. (key feature 3)
 #### User Stories:
 - As RC I want to be able to start an instance of the backend so that if there is no greater internet connection racers can locally share their tracks. Later tracks can be uploaded for wider viewing either by RC or each Racer individually.
   - *Acceptance Criteria:*
@@ -67,7 +69,8 @@ Description: The ability to create a local instance of the program so that full 
 ***
 
 ### [Core Feature #5] Ability to See Race Results *(functional feature)*
-Description: Race result calculations are available within the application (key feature 5) 
+#### Description:
+- Race result calculations are available within the application (key feature 5) 
 #### User Stories:
 - As RC I want the application to automatically calculate race results. The program should use the start time, along with the tracked time for a finish line to calculate the corrected time for each boat. The start and end times should both be editable by RC, as well as the handicap used to calculate the time for each boat.
   - *Acceptance Criteria:*
@@ -81,7 +84,8 @@ Description: Race result calculations are available within the application (key 
 ## Features
 
 ### Automatic performance analysis
-Description: The application will calculate how each boat performed on different sections of the race course and provide a visual display of those comparisons
+#### Description:
+- The application will calculate how each boat performed on different sections of the race course and provide a visual display of those comparisons
 #### User stories:
 - As a racer, I would like to get information on where I gained upon my competition, and where I lost.
 - As RC I would like to see how each boat's performance compares so that I can make more accurate rating adjustments.    
@@ -93,8 +97,8 @@ Description: The application will calculate how each boat performed on different
  
 
 ### Live Map of Race Participants 
-####Description:
-Racer locations connected to a race event should be uploaded and visible in real-time, with live update race position available to the racers. 
+#### Description:
+- Racer locations connected to a race event should be uploaded and visible in real-time, with live update race position available to the racers. 
 #### User stories:
 - As a racer, I want to see my competitors' current path on a live map, so that I can plan my trajectory accordingly.
   - *Acceptance Criteria:*
