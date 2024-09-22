@@ -22,22 +22,17 @@ Description: Tracking of position, with the ability to share this track with oth
     - While tracking the app will have the option to stop tracking.
     - Once a track has been stopped if it was a part of a race, the app will attempt to upload that track to the server. If the server is not available, it will upload during the next connection. 
     - I should be able to attach my name, position, as well as boat name to an uploaded track
-- Racer locations connected to a race event should be uploaded and visible in real-time, with live update race position available to the racers.
-  - *Acceptance Criteria:*
-    - If an internet connection is available while tracking the app should upload tracks as each new GPS position.
-    - All racer locations should be visible on the race map
-    - The tracking page should include your current placement in the race and the difference between you, the boat behind and the boat in front.
 
 ***
 
 ### [Core Feature #2] Server can Handle Moderate Loads *(non-functional feature)*
 Description: Since racers will be able to create multiple tracks while offline, the cloud server needs to handle sudden spikes of user tracks being sent, along with sending racers track updates
-#### User Stories
-- As a user I want to... [wip]
-  - *Acceptance Criteria:*
-    - Cloud server handles a minimum of 7 tracks uploaded concurrently, by 150 users within 1 minute. 
 
-<--! Tracks that are attached to the same race should be visible all together with the race course.
+- *Acceptance Criteria:*
+    - Cloud server handles a minimum of 7 tracks uploaded concurrently, by 150 users within 1 minute. 
+<!-- #### User Stories
+- As a user I want to... [wip]
+Tracks that are attached to the same race should be visible all together with the race course.
 The ability to handle at least 7 tracks being uploaded by 150 users at the same time. (key feature 1) -->
 
 ***
@@ -96,4 +91,15 @@ Description: The application will calculate how each boat performed on different
     - On the screen that allows viewing of all racer tracks, each track should be toggleable to view its performance
     - If a track is toggled on, sections where it was faster than its average should be green, sections that were "close" to average should be yellow, and sections that it was slow should be red
  
+
+### Live Map of Race Participants 
+####Description:
+Racer locations connected to a race event should be uploaded and visible in real-time, with live update race position available to the racers. 
+#### User stories:
+- As a racer, I want to see my competitors' current path on a live map, so that I can plan my trajectory accordingly.
+  - *Acceptance Criteria:*
+    - (If an internet connection is available while tracking GPS) The mobile app should upload GPS position every 2 meters.
+    - For each racer during a race, pull all other racers' current location data from the server every 1 second.
+    - Racers' current locations should be visible on the race map
+    - The tracking page should include your current placement in the race and the difference between you, the boat behind and the boat in front.
 ***
