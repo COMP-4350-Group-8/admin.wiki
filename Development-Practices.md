@@ -3,33 +3,33 @@
 ## Repo
 
 ### Repo Structure
-Folders:
-```mn
-admin
-└── meetings
-└── sprints
-   ├── sprint-0
-   ├── sprint-1
-   ├── sprint-2
-   └── sprint-3
+**Folder naming scheme: [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Kebab_case)**
+```
+admin/
+├── assets/
+├── meetings/
+└── sprints/
+   ├── sprint-0/
+   ├── sprint-1/
+   ├── sprint-2/
+   └── sprint-3/
 
-comp4350-project
-└── Backend
-├── Frontend
-   └── React
-   └── Flutter
-└── .github
+comp4350-project/
+├── backend/
+├── frontend/
+|   ├── react/
+|   └── flutter/
+└── .github/
    └── ISSUE_TEMPLATE
 ```
 
 ## Issue Tracking
 
 ### Issue Hierarchy
-```mn
-Feature
-└── User Stories
-   └── Tasks
+```
+Feature > UserStory > Task
 
+NonFunctionalRequirement(NFR) > Task
 ```
 
 ### Issue Labels
@@ -45,5 +45,5 @@ Priority (p.):
 Status (s.):
 `[OnHold] [Rejected] [ToReview]`
 
-Atribute (a-):
+Attribute (a-):
 `[Documentation] [MVP]`
