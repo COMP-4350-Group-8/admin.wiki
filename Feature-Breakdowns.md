@@ -10,7 +10,7 @@ Feature
 
 ## Core Features
 
-### [Core Feature #1] Ability to Share the Current Path Taken *(functional feature)*
+### [Core Feature #1] [Ability to Share the Current Path Taken](https://github.com/COMP-4350-Group-8/comp4350-project/issues/1) *(functional feature)*
 #### Description:
 - Tracking of position, with the ability to share this track with other users and RCs. <!-- [optional] Tracking should be attachable to a race but it is not required. --> <!-- [UserStory] The tracks will all be stored on the local device and uploadable to the greater database. -->
 #### User Stories:
@@ -25,7 +25,7 @@ Feature
 
 ***
 
-### [Core Feature #2] Server can Handle Moderate Loads *(non-functional feature)*
+### [Core Feature #2] [Server can Handle Moderate Loads](https://github.com/COMP-4350-Group-8/comp4350-project/issues/2) *(non-functional feature)*
 #### Description:
 - Since racers will be able to create multiple tracks while offline, the cloud server needs to handle sudden spikes of user tracks being sent, along with sending racers track updates
 #### Acceptance Criteria:
@@ -37,7 +37,7 @@ The ability to handle at least 7 tracks being uploaded by 150 users at the same 
 
 ***
 
-### [Core Feature #3] Ability to Manage Race Course *(functional feature)*
+### [Core Feature #3] [Ability to Manage Race Course](https://github.com/COMP-4350-Group-8/comp4350-project/issues/3) *(functional feature)*
 #### Description:
 - Creation of race courses and attached race events.
 #### User Stories:
@@ -58,7 +58,7 @@ The ability to handle at least 7 tracks being uploaded by 150 users at the same 
 
 ***
 
-### [Core Feature #4] Offline Capabilities *(functional feature)*
+### [Core Feature #4] [Offline Capabilities](https://github.com/COMP-4350-Group-8/comp4350-project/issues/4) *(functional feature)*
 #### Description:
 - The ability to create a local instance of the program so that full functionality is available without a greater internet connection.
 #### User Stories:
@@ -68,7 +68,7 @@ The ability to handle at least 7 tracks being uploaded by 150 users at the same 
 
 ***
 
-### [Core Feature #5] Ability to See Race Results *(functional feature)*
+### [Core Feature #5] [Ability to See Race Results](https://github.com/COMP-4350-Group-8/comp4350-project/issues/5) *(functional feature)*
 #### Description:
 - Race result calculations are available within the application 
 #### User Stories:
@@ -83,7 +83,7 @@ The ability to handle at least 7 tracks being uploaded by 150 users at the same 
 
 ## Features
 
-### Automatic performance analysis
+### [Automatic performance analysis](https://github.com/COMP-4350-Group-8/comp4350-project/issues/11)
 #### Description:
 - The application will calculate how each boat performed on different sections of the race course and provide a visual display of those comparisons
 #### User stories:
@@ -96,7 +96,7 @@ The ability to handle at least 7 tracks being uploaded by 150 users at the same 
     - If a track is toggled on, sections where it was faster than its average should be green, sections that were "close" to average should be yellow, and sections that it was slow should be red
  
 
-### Live Map of Race Participants 
+### [Live Map of Race Participants](https://github.com/COMP-4350-Group-8/comp4350-project/issues/14) 
 #### Description:
 - Racer locations connected to a race event should be uploaded and visible in real-time, with live update race position available to the racers. 
 #### User stories:
