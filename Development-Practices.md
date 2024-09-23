@@ -1,5 +1,27 @@
 # Development Practices
 
+## Repo
+
+### Repo Structure
+Folders:
+```mn
+admin
+└── meetings
+└── sprints
+   ├── sprint-0
+   ├── sprint-1
+   ├── sprint-2
+   └── sprint-3
+
+comp4350-project
+└── Backend
+├── Frontend
+   └── React
+   └── Flutter
+└── .github
+   └── ISSUE_TEMPLATE
+```
+
 ## Issue Tracking
 
 ### Issue Hierarchy
