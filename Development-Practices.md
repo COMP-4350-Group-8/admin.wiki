@@ -23,6 +23,8 @@ comp4350-project/
    └── ISSUE_TEMPLATE
 ```
 
+---
+
 ## Issue Tracking
 
 ### Issue Hierarchy
@@ -47,3 +49,16 @@ Status (s.):
 
 Attribute (a-):
 `[Documentation] [MVP]`
+
+---
+
+## Dev Tools & Programs
+
+### Web Client for Testing
+
+### Mobile Client for Testing
+OS: Andriod
+
+Emulator:
+- Phone: Pixel 7a
+- Running: Android 14 (API Level: 34) <!-- Google Play Intel x86_64 Atom System Image API 34 (revision 14) -->
