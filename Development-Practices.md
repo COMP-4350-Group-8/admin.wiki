@@ -53,16 +53,25 @@ Attribute (a-):
 ---
 
 ## Dev Tools & Programs
+### Backend
 
-### Tested Devices/Environments
-**Web Client for Testing:**
-<!-- - Browser --> 
-<!--   - Version: --> 
-<!--   - API Level: --> 
+### Frontend
+- Flutter
+  - Version: 
+- Visual Studio Code (For Flutter)
+  - Version: 1.77 (or later)
+  - Extensions:
+    - [Flutter extension for VS Code](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter)
+    - [Dart dependency for Flutter](https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code)
 
-**Mobile Client:**
-- Android Emulator:
+### Testing & Deployment - Devices/Environments
+**- Web Client for Testing:**
+  - Browser: --> 
+  - Version: --> 
+  - API Level: --> 
+
+**- Mobile Client Emulator:**
   - Phone: Pixel 7a
-  - Version: Android 14 
-  - API Level: 34 <!-- Google Play Intel x86_64 Atom System Image API 34 (revision 14) -->
+  - Version: Android 15 
+  - API Level: 35 <!--  -->
   - *(Default settings in Android Strudio's emulator for all other settings)*
