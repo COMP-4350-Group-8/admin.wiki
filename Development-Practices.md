@@ -56,8 +56,10 @@ Attribute (a-):
 ### Backend
 
 ### Frontend
-- Flutter
-  - Version: 
+- Flutter (For Mobile Client)
+  - Version: 3.24.3
+- Dart (For Flutter)
+  - Version: 3.5.3 *(Flutter handles)*
 - Visual Studio Code (For Flutter)
   - Version: 1.77 (or later)
   - Extensions:
