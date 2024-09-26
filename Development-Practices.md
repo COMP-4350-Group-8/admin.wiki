@@ -54,11 +54,15 @@ Attribute (a-):
 
 ## Dev Tools & Programs
 
-### Web Client for Testing
+### Tested Devices/Environments
+**Web Client for Testing:**
+<!-- - Browser --> 
+<!--   - Version: --> 
+<!--   - API Level: --> 
 
-### Mobile Client for Testing
-OS: Andriod
-
-Emulator:
-- Phone: Pixel 7a
-- Running: Android 14 (API Level: 34) <!-- Google Play Intel x86_64 Atom System Image API 34 (revision 14) -->
+**Mobile Client:**
+- Android Emulator:
+  - Phone: Pixel 7a
+  - Version: Android 14 
+  - API Level: 34 <!-- Google Play Intel x86_64 Atom System Image API 34 (revision 14) -->
+  - *(Default settings in Android Strudio's emulator for all other settings)*
