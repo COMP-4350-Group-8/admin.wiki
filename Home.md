@@ -1,4 +1,13 @@
 ## COMP 4350 Group 8
+Name | GitHub username | Key Roles[*](## "Members all perform full-stack dev tasks, throughout the entire project")
+-- | -- | --
+Owen Hnylycia | [OwenHny](https://github.com/OwenHny) | Backend Coordinator & Concept Lead
+Robert L | [Von-Seth](https://github.com/Von-Seth) | Frontend Coordinator[*](## "two members hold this") & Flutter Lead
+Brett Loewen | [BrettLoewen](https://github.com/BrettLoewen) | Full-Stack Dev & Docker 
+Azat Nurlan Uulu | [nurlanua](https://github.com/nurlanua) | Backend Coordinator
+Shaun Paraplammoottil Cheriyan | [Shaun-P-Cheriyan](https://github.com/Shaun-P-Cheriyan) | Frontend Coordinator[*](## "two members hold this") & REACT Lead
+
+[^1]: Members all perform full-stack dev tasks throughout the project
 
 ### Owen
 - Concept Lead
