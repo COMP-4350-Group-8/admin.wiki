@@ -21,7 +21,7 @@ For sprint 1 the other 4 features will not be being tested as they will not be c
 Name | Net ID | GitHub username | Role
 -- | -- | -- | --
 Owen Hnylycia | hnylycio | OwenHny | Full-Stack Developer
-Robert Loader | loaderr | Von-Seth | Full-Stack Developer
+Robert L |         | Von-Seth | Full-Stack Developer
 Brett Loewen | loewneb1 | BrettLoewen | Full-Stack Developer
 Azat Nurlan Uulu | nurlanua | nurlanua  | Full-Stack Developer
 Shaun Paraplammoottil Cheriyan | parapla1 | Shaun-P-Cheriyan | Full-Stack Developer
