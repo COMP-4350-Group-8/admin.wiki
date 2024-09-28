@@ -1,4 +1,10 @@
-## COMP 4350 Group 8
+> [!IMPORTANT]
+> **This project is for educational purposes.**
+>
+> **Group project for COMP 4350 and is not a commercial product.**
+
+
+## COMP 4350 Group 8 Members
 Name | GitHub username | Key Roles[*](## "Members all perform full-stack dev tasks, throughout the entire project")
 -- | -- | --
 Owen Hnylycia | [OwenHny](https://github.com/OwenHny) | Backend Coordinator[*](## "Includes: Database Coordinator & Server Coordinator") & Concept Lead
@@ -20,5 +26,10 @@ Shaun Paraplammoottil Cheriyan | [Shaun-P-Cheriyan](https://github.com/Shaun-P-C
 ## Acknowledgements
 - [SE-EDU Working with GitHub labels](https://se-education.org/guides/guidelines/labels.html)
   - Issue label structure
+  - Issue label descriptions
 - [NerdyNomads' Text-Savvy Repo](https://github.com/NerdyNomads/Text-Savvy)
   - Prior classes' repo. Given as an example from prof
+  - Wiki format inspiration
+  - Testing Plan format
+- [KWINDOO](https://kwindoo.com/)
+  - Great inspiration for this (school) project. _A key difference is our goal for offline capabilities of many features_
