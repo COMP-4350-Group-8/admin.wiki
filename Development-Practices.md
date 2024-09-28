@@ -1,6 +1,4 @@
-# Development Practices
-
-## Repo
+# Repo
 
 ### Repo Structure
 **Folder naming scheme: [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Kebab_case)**
@@ -29,7 +27,7 @@ comp4350-project/
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 
-## Issue Tracking
+# Issue Tracking
 
 ### Issue Hierarchy
 ```
@@ -61,18 +59,13 @@ Attribute (a-):
 
 
 # Branching
-## Example (work in progress)
+### Example (work in progress)
 ```mermaid
-%%{init: {'gitGraph': {'showBranches': true,'showCommitLabel': false}} }%%
+%%{init: {'theme': 'base', 'gitGraph':{'showBranches': true, 'showCommitLabel': false, 'mainBranchOrder': 2}} }%%
 gitGraph
-   commit
-   branch staging
-   commit
-   commit
-   checkout main
-   commit
-   commit
-   branch Production
+ commit
+ branch "Working Branch" order: 1
+ branch Production order: 3
 ```
 
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
@@ -80,7 +73,7 @@ gitGraph
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 
-## Dev Tools & Programs
+# Dev Tools & Programs
 ### Backend
 
 ### Frontend
@@ -95,12 +88,11 @@ gitGraph
     - [Dart dependency for Flutter](https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code)
 
 ### Testing & Deployment - Devices/Environments
-**- Web Client for Testing:**
+- **Web Client for Testing:**
   - Browser: --> 
   - Version: --> 
   - API Level: --> 
-
-**- Mobile Client Emulator:**
+- **Mobile Client Emulator:**
   - Phone: Pixel 7a
   - Version: Android 15 
   - API Level: 35 <!--  -->
