@@ -16,7 +16,7 @@ comp4350-project/
 ├── backend/
 ├── frontend/
 |   ├── react/
-|   └── flutter/
+|   └── flutter_client/
 └── .github/
    └── ISSUE_TEMPLATE
 ```
