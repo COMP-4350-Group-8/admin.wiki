@@ -38,3 +38,4 @@ Shaun Paraplammoottil Cheriyan | [Shaun-P-Cheriyan](https://github.com/Shaun-P-C
     - [Flutter GitHub Actions Example Project](https://github.com/nabilnalakath/flutter-githubaction)
     - [Minimal CI CD setup with Flutter and GitHub Actions](https://prasadsunny1.medium.com/minimal-ci-cd-setup-with-flutter-and-github-actions-part-1-3fffa0e71201)
     - [Flutter GitHub Actions - Automate Your Workflow](https://www.youtube.com/watch?v=rpQKpXjH5vs&ab_channel=RobertBrunhage)
+    - [Wallis: Composite GitHub Actions](https://wallis.dev/blog/composite-github-actions)
