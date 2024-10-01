@@ -33,6 +33,8 @@ Shaun Paraplammoottil Cheriyan | [Shaun-P-Cheriyan](https://github.com/Shaun-P-C
   - Testing Plan format
 - [KWINDOO](https://kwindoo.com/)
   - Great inspiration for this (school) project. _A key difference is our goal for offline capabilities of many features_
-- Setting up Flutter CI with GitHub Actions
-  - [Minimal CI CD setup with Flutter and GitHub Actions](https://prasadsunny1.medium.com/minimal-ci-cd-setup-with-flutter-and-github-actions-part-1-3fffa0e71201)
-  - [Flutter GitHub Actions - Automate Your Workflow](https://www.youtube.com/watch?v=rpQKpXjH5vs&ab_channel=RobertBrunhage)
+- Setting up CI with GitHub Actions
+  - Flutter:
+    - [Flutter GitHub Actions Example Project](https://github.com/nabilnalakath/flutter-githubaction)
+    - [Minimal CI CD setup with Flutter and GitHub Actions](https://prasadsunny1.medium.com/minimal-ci-cd-setup-with-flutter-and-github-actions-part-1-3fffa0e71201)
+    - [Flutter GitHub Actions - Automate Your Workflow](https://www.youtube.com/watch?v=rpQKpXjH5vs&ab_channel=RobertBrunhage)
