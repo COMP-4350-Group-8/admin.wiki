@@ -59,6 +59,20 @@ Attribute (a-):
 
 
 # Branching
+
+### Branch Naming
+- (Unless `main`) Branch names' are prefixed with a category, followed by a forward slash `/` (e.x. `dev/`)
+- Branch names are in [(kebab-case)](https://en.wikipedia.org/wiki/Letter_case#Kebab_case)** (e.x. `branch-name`)
+Examples:
+
+| Correct | Wrong |
+| :--- | :--- |
+| ✅`dev/your-branch-name` | ❌`dev-your-branch-name` |
+| ✅`dev/rc-form-remove` | ❌`dev.rc-form-remove` |
+| ✅`dev/race-add-boat` | ❌`dev/raceAddBoat` |
+| ✅`dev/foo-button` | ❌`Dev/foo--button` | 
+| ✅`dev/play-button` | ❌`Dev/play-button` | 
+
 ### Example (work in progress)
 ```mermaid
 %%{init: {'theme': 'base', 'gitGraph':{'showBranches': true, 'showCommitLabel': false, 'mainBranchOrder': 2}} }%%
