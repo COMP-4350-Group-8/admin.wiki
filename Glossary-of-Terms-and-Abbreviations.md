@@ -1,4 +1,4 @@
-## Race Committee (RC)
+## Race Committee (RC) | Race Organizers | Race Coordinators
 A group (or individual) who organizes and runs races
 
 ## Regatta
