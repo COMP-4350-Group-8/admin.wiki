@@ -15,5 +15,8 @@
 - Database Structure
 - Network
 ## [How-to Compile & Run Code](Build-Code)
+- Backend
+- REACT
+- Flutter
 ## [Testing Plan](Testing-Plan)
 ## [Glossary of Terms and Abbreviations](Glossary-of-Terms-and-Abbreviations)
