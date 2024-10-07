@@ -14,6 +14,6 @@
 - Architecture
 - Database Structure
 - Network
-## [How to Run](Build-Code)
+## [How-to Compile & Run Code](Build-Code)
 ## [Testing Plan](Testing-Plan)
 ## [Glossary of Terms and Abbreviations](Glossary-of-Terms-and-Abbreviations)
