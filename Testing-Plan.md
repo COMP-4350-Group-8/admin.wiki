@@ -1,11 +1,13 @@
 # Testing Plan
 
+> [!CAUTION]
+> This page **needs to be updated** prior to 2024-10-9 **ASAP**
+<!--
 *Changelog*
-
 Version | Change Date | By | Description
 -- | -- | -- | --
 1 | 27/09/2024 | Brett Loewen | Initial draft
-
+-->
 ## Introduction
 
 ### Scope
@@ -16,8 +18,8 @@ For sprint 1 we will be testing 1 feature: [Ability to Manage Race Course](https
 
 For sprint 1 the other 4 features will not be being tested as they will not be completed for the end of sprint 1. Additionally, some aspects of the feature Ability to Manager Race Course will also not be tested, such as the ability to define the race's course and grouping several race courses together as a regatta. 
 
+<!--
 ### Roles and Responsibilities
-
 Name | Net ID | GitHub username | Role
 -- | -- | -- | --
 Owen Hnylycia | hnylycio | OwenHny | Full-Stack Developer
@@ -25,6 +27,7 @@ Robert L |         | Von-Seth | Full-Stack Developer
 Brett Loewen | loewneb1 | BrettLoewen | Full-Stack Developer
 Azat Nurlan Uulu | nurlanua | nurlanua  | Full-Stack Developer
 Shaun Paraplammoottil Cheriyan | parapla1 | Shaun-P-Cheriyan | Full-Stack Developer
+-->
 
 ## Test Methodology
 
