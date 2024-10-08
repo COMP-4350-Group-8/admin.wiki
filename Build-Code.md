@@ -38,10 +38,8 @@
 	- If the DB username and password need to be changed in the project, SailDBContext.cs and appsettings.json should be updated accordingly
 - Make a local copy of the repo
 - open SailMapper in visual studio /comp4350-project/backend/SailMapper.sln
-- open a package manager console, Tools -> NuGet Package Manager -> Package Manager Console
-- Run: `Update-Package`
 - In the solution explorer tab, right click SailMapper  and open a terminal
-- Run: `dotnet tool install --global dotnet-ef`, then `dotnet ef database update`
+- Run: `dotnet restore`, `dotnet tool install --global dotnet-ef`, then `dotnet ef database update`
 - At the top of visual studio ensure that "SailMapper" is the startup item and "https" is the startup project, click run 
 --- 
 ---
