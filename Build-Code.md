@@ -35,7 +35,7 @@
 
 - Install Visual studio 2022
 - Install MySql community https://dev.mysql.com/downloads/mysql/
-	- If the DB username and password need to be changed in the project, SailDBContext.cs and appsettings.json should be updated acordingly
+	- If the DB username and password need to be changed in the project, SailDBContext.cs and appsettings.json should be updated accordingly
 - Make a local copy of the repo
 - open SailMapper in visual studio /comp4350-project/backend/SailMapper.sln
 - open a package manager console, Tools -> NuGet Package Manager -> Package Manager Console
