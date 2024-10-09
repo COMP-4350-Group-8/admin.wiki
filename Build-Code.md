@@ -1,37 +1,15 @@
 # How to How-to Compile & Run
 
 ## General
-
-> [!WARNING]
-> Info needed
-
-### Dependencies
-
-> [!WARNING]
-> Info needed
-
-### Steps
-
-> [!WARNING]
-> Info needed
+> [!NOTE]
+> If you don't have access to a required resource you can reach out to us
 
 --- 
 ---
 
-## Backend
-
-> [!WARNING]
-> Info needed
-
-### Dependencies
-
-> [!WARNING]
-> Info needed
+## Backend 
 
 ### Steps
-
-> [!WARNING]
-> Info needed
 
 - Install Visual studio 2022
 - Install MySql community https://dev.mysql.com/downloads/mysql/
@@ -51,15 +29,7 @@ If at any point there is an error message requesting which project some code sho
 ---
 
 
-## REACT
-
-> [!WARNING]
-> Info needed
-
-### Dependencies
-
-> [!WARNING]
-> Info needed
+## REACT [Frontend: RC_Client] 
 
 ### Steps
 
@@ -72,11 +42,6 @@ Here are the steps to get our React frontend running on your machine:
 5. Run `npm run test` in a terminal to run the tests
     - You can also run `npm run test:ui` to get the test results listed out in a browser window
 
---- 
----
-
-
-# How to How-to Compile & Run
 --- 
 ---
 
