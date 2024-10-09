@@ -1,6 +1,5 @@
 # How to How-to Compile & Run
 
-## General
 > [!NOTE]
 > If you don't have access to a required resource you can reach out to us
 
