@@ -9,16 +9,16 @@
 
 ### Steps
 
-- Install Visual studio 2022
-- Install MySql community https://dev.mysql.com/downloads/mysql/
+1. Install Visual studio 2022
+2. Install MySql community https://dev.mysql.com/downloads/mysql/
 	- If the DB username and password need to be changed in the project, SailDBContext.cs and appsettings.json should be updated accordingly
-- Make a local copy of the repo
-- open SailMapper in visual studio /comp4350-project/backend/SailMapper.sln
-- In the solution explorer tab, right click SailMapper  and open a terminal
-- Run: `dotnet restore`, `dotnet tool install --global dotnet-ef`, then `dotnet ef database update`
-- At the top of visual studio ensure that "SailMapper" is the startup item and "https" is the startup project, click run 
-- To run tests, in the terminal `dotnet test`
-- To run Linting, in the terminal `dotnet format SailMapper.sln`
+3. Pull the latest release from the [Project Repo](https://github.com/COMP-4350-Group-8/comp4350-project) (Please note that we have 2 repos. __you do not__ want to use the admin repo)
+4. open SailMapper in visual studio /comp4350-project/backend/SailMapper.sln
+5. In the solution explorer tab, right click SailMapper  and open a terminal
+6. Run: `dotnet restore`, `dotnet tool install --global dotnet-ef`, then `dotnet ef database update`
+7. At the top of visual studio ensure that "SailMapper" is the startup item and "https" is the startup project, click run 
+8. To run tests, in the terminal `dotnet test`
+9. To run Linting, in the terminal `dotnet format SailMapper.sln`
 
 If at any point there is an error message requesting which project some code should be ran against, you must be in the /SailMapper folder and append SailMapper.sln to the command
 
@@ -31,13 +31,12 @@ If at any point there is an error message requesting which project some code sho
 
 ### Steps
 
-Here are the steps to get our React frontend running on your machine:
-
 1. If you don't already have Node.js, download and install it from https://nodejs.org/en and confirm it setup correctly by running `node --version`
-2. Navigate to the frontend/react folder in the project
-3. Run `npm install` in a terminal
-4. Run `npm run dev` in a terminal and go to http://localhost:5173/ in a browser to access the running website
-5. Run `npm run test` in a terminal to run the tests
+2. Pull the latest release from the [Project Repo](https://github.com/COMP-4350-Group-8/comp4350-project) (Please note that we have 2 repos. __you do not__ want to use the admin repo)
+3. Navigate to the frontend/react folder in the project
+4. Run `npm install` in a terminal
+5. Run `npm run dev` in a terminal and go to http://localhost:5173/ in a browser to access the running website
+6. Run `npm run test` in a terminal to run the tests
     - You can also run `npm run test:ui` to get the test results listed out in a browser window
 
 --- 
