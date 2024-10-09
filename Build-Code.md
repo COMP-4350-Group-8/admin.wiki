@@ -41,6 +41,10 @@
 - In the solution explorer tab, right click SailMapper  and open a terminal
 - Run: `dotnet restore`, `dotnet tool install --global dotnet-ef`, then `dotnet ef database update`
 - At the top of visual studio ensure that "SailMapper" is the startup item and "https" is the startup project, click run 
+- To run tests, in the terminal `dotnet test`
+- To run Linting, in the terminal `dotnet format SailMapper.sln`
+
+If at any point there is an error message requesting which project some code should be ran against, you must be in the /SailMapper folder and append SailMapper.sln to the command
 --- 
 ---
 
