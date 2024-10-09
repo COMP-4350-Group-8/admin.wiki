@@ -5,9 +5,8 @@
 > If you don't have access to a required resource you can reach out to us
 
 --- 
----
 
-## Backend 
+## Backend [Server & API]
 
 ### Steps
 
