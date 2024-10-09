@@ -45,6 +45,8 @@
 - To run Linting, in the terminal `dotnet format SailMapper.sln`
 
 If at any point there is an error message requesting which project some code should be ran against, you must be in the /SailMapper folder and append SailMapper.sln to the command
+
+
 --- 
 ---
 
