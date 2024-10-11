@@ -1,12 +1,11 @@
 # Testing Plan
 
-> [!CAUTION]
-> This page **needs to be updated** prior to 2024-10-9 **ASAP**
 <!--
 *Changelog*
 Version | Change Date | By | Description
 -- | -- | -- | --
 1 | 27/09/2024 | Brett Loewen | Initial draft
+2 | 11/10/2024 | Brett Loewen | Sprint 1 Update
 -->
 ## Introduction
 
@@ -33,7 +32,9 @@ Shaun Paraplammoottil Cheriyan | parapla1 | Shaun-P-Cheriyan | Full-Stack Develo
 
 ### Test Levels
 
-We will have unit tests for all code in the backend and any logic code in the frontends. We will have integration tests for the backend and database communication. We will have acceptance tests to manually confirm the frontends and backend are working together properly.
+We will have unit tests for all code in the backend and any logic code in the frontends. We will have integration tests for the backend and database communication, as well as any logic in the frontends that merit it. We will have acceptance tests to manually confirm the frontends and backend are working together properly.
+
+The tests below are the tests we have planned, but more implementation is required before the tests can be written.
 
 #### [Ability to Share the Current Path Taken](https://github.com/COMP-4350-Group-8/comp4350-project/issues/1)
 - Make sure that the user's position data is tracked and stored as a track.
@@ -45,7 +46,7 @@ We will have unit tests for all code in the backend and any logic code in the fr
 - Make sure that stopping a track that was linked to a race will mark it as pending upload.
 - Make sure users can attach their name, position, and boat name to an uploaded track.
 #### [Server can Handle Moderate Loads](https://github.com/COMP-4350-Group-8/comp4350-project/issues/2)
-- Make sure the server can handle 7 tracks uploaded concurrently, by 150 users within 1 minute. (?)
+- Make sure the server can handle 7 tracks uploaded concurrently, by 150 users within 1 minute.
 #### [Ability to Manage Race Course](https://github.com/COMP-4350-Group-8/comp4350-project/issues/3)
 - Make sure a race course can be created.
 - Make sure a race cannot be created if it does contain at least two gates which define the start and finish lines.
@@ -58,7 +59,7 @@ We will have unit tests for all code in the backend and any logic code in the fr
 - Make sure text notes and pdf files can be added to a race.
 - Make sure added text notes and pdf files can be accessed by users.
 #### [Offline Capabilities](https://github.com/COMP-4350-Group-8/comp4350-project/issues/4)
-- Make sure every test can be manually completed by users with only a local internet connection (no greater internet connection). (?)
+- Make sure every test can be manually completed by users with only a local internet connection (no greater internet connection).
 #### [Ability to See Race Results](https://github.com/COMP-4350-Group-8/comp4350-project/issues/5)
 - Make sure race results are calculated correctly from the uploaded track data.
 - Make sure race coordinators can edit start times of tracks.
@@ -73,15 +74,14 @@ Our testing will be complete when every story has at least one test, our logic c
 ### Testing Tools
 
 - GitHub Actions
-- React testing library?
-- Flutter testing library?
-- .NET testing library?
+- Vitest
+- Flutter's flutter_test package
 
 ### Test Environment
 
 Minimum hardware requirements:
 - Windows 10 or above
-- Android 14 (API 34)?
+- Android 14 (API 34)
 
 Minimum software requirements:
-- Chrome browser 129?
+- Chrome browser 129
