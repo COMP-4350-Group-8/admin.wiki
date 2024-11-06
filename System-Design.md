@@ -74,3 +74,26 @@ end
 ```
 
 ### [Core Feature 5] Ability to See Race Results
+
+```mermaid
+sequenceDiagram
+
+participant R as Racer(s)
+participant C as Race Coordinator 
+participant B as Backend
+
+alt has Internet Connection
+    R ->>+ B: request Race Results
+    B ->>+ C: check for race updates
+    C -->>- B: send any race updates
+    B -->>- R: send Race Results
+
+else has RC Connection
+    R ->>+ C: request Race Results
+    C -->>- R: send Race Results
+
+else has No Connection
+    Note over R,B: Hold Request
+end
+
+```
