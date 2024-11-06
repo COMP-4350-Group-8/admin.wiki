@@ -14,6 +14,7 @@
 - Architecture
 - Database Structure
 - Network
+- Sequence Diagrams
 ## [How-to Compile & Run Code](Build-Code)
 - Backend
 - REACT
