@@ -14,6 +14,7 @@
 ## Sequence Diagrams
 
 ### [Core Feature 1] Ability to Share the Current Path Taken
+---
 
 ```mermaid
 sequenceDiagram
@@ -51,8 +52,30 @@ end
 ### [Core Feature 2] Server can Handle Moderate Loads
 
 ### [Core Feature 3] Ability to Manage Race Course
+---
+
+```mermaid
+sequenceDiagram
+
+participant I as Racer / Coordinator
+participant B as Backend
+
+I ->>+ B: request a Race Course
+alt Item Does Exist
+    B -->> I: return a Race Course
+    activate I
+else Item Does NOT Exist
+    B -->>- I: {404} Not Found
+    
+end
+I ->>+ B: submit (New / Modified) Race Course
+deactivate I
+
+B -->>- I: return return results
+```
 
 ### [Core Feature 4] Offline Capabilities
+---
 
 ```mermaid
 sequenceDiagram
@@ -74,6 +97,8 @@ end
 ```
 
 ### [Core Feature 5] Ability to See Race Results
+
+---
 
 ```mermaid
 sequenceDiagram
