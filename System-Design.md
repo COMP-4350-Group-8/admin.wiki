@@ -5,6 +5,68 @@
 
 ## Database Structure
 
+```mermaid
+erDiagram
+
+    tracks {
+        int Id
+        REPLACE_ME REPLACE_ME
+    }
+
+    boatrace {
+        int ParticipantsId
+        int RacesId
+    }
+
+    results {
+        int Id
+        REPLACE_ME REPLACE_ME
+    }
+
+    races {
+        int Id
+        REPLACE_ME REPLACE_ME
+    }
+
+    regattas {
+        int Id
+        string Name
+        string Description
+    }
+
+    courses {
+        int Id
+        REPLACE_ME REPLACE_ME
+    }
+
+    boats {
+        int Id
+        REPLACE_ME REPLACE_ME
+    }
+
+    ratings {
+        int Id
+
+    }
+
+    coursemarks {
+        int Id
+        REPLACE_ME REPLACE_ME
+    }
+
+    regattas ||--|{ races: REPLACE_ME
+    courses ||--|{ races: REPLACE_ME
+    races ||--|{ results: REPLACE_ME
+    races ||--|{ tracks: REPLACE_ME
+    races ||--|{ boatrace: REPLACE_ME
+    courses ||--|{ coursemarks: REPLACE_ME
+    coursemarks ||--|{ coursemarks: REPLACE_ME
+
+    ratings ||--|{ boats: REPLACE_ME
+    results ||--|{ boats: REPLACE_ME
+    tracks ||--|{ boats: REPLACE_ME
+    boatrace ||--|{ boats: REPLACE_ME
+```
 
 ## API Endpoints
 
