@@ -8,4 +8,50 @@
 
 ## API Endpoints
 
+
 ## Network
+
+## Sequence Diagrams
+
+```mermaid
+sequenceDiagram
+
+participant R as Racer(s)
+participant C as Race Coordinator 
+participant B as Backend
+
+loop Every (Time interval)
+    alt has Internet Connection
+        R ->>+ B: send Location
+        B -->>+ C: send Location of Racer
+
+        C ->>- B: send Location of Racers(s)
+        B -->>- R: send Location of Racer(s)
+    else has RC Connection
+        R ->>+ C: send Location
+        C -->>+ B: send Location of Racer(s)
+        B -->>- C: send Location of Racer(s)
+        C -->>- R: send locaiton of Racers(s)
+        Note over B: Hold Transfers
+    else has No Connection
+        Note over R,B: Hold Transfers
+    end
+    opt Update Both
+        R ->>+ B: send Location
+        B -->>- C: send Location of Racer
+
+        R ->>+ C: send Location
+        C -->>- B: send Location of Racer
+    end
+end
+```
+
+### [Core Feature 1] Ability to Share the Current Path Taken
+
+### [Core Feature 2] Server can Handle Moderate Loads
+
+### [Core Feature 3] Ability to Manage Race Course
+
+### [Core Feature 4] Offline Capabilities
+
+### [Core Feature 5] Ability to See Race Results
