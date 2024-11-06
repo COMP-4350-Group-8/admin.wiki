@@ -13,6 +13,8 @@
 
 ## Sequence Diagrams
 
+### [Core Feature 1] Ability to Share the Current Path Taken
+
 ```mermaid
 sequenceDiagram
 
@@ -46,12 +48,29 @@ loop Every (Time interval)
 end
 ```
 
-### [Core Feature 1] Ability to Share the Current Path Taken
-
 ### [Core Feature 2] Server can Handle Moderate Loads
 
 ### [Core Feature 3] Ability to Manage Race Course
 
 ### [Core Feature 4] Offline Capabilities
+
+```mermaid
+sequenceDiagram
+
+participant R as Racer(s)
+participant C as Race Coordinator 
+participant B as Backend
+
+loop Every (Time interval)
+    alt has RC Connection
+        R ->>+ C: send Info
+        C -->>- R: send Info of Racers(s)
+        Note over B: Hold Transfers
+    else has No Connection
+        Note over R,B: Hold Transfers
+    end
+end
+
+```
 
 ### [Core Feature 5] Ability to See Race Results
