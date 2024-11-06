@@ -78,7 +78,7 @@ end
 ```mermaid
 sequenceDiagram
 
-participant R as Racer(s)
+participant R as Racer
 participant C as Race Coordinator 
 participant B as Backend
 
