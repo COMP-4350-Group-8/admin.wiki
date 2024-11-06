@@ -49,7 +49,32 @@ loop Every (Time interval)
 end
 ```
 
+
 ### [Core Feature 2] Server can Handle Moderate Loads
+---
+
+```mermaid
+sequenceDiagram
+
+participant R as Racer(s)
+participant C as Race Coordinator 
+participant B as Backend
+
+Note over R,B:. . . 
+
+rect rgba(10,10,100,.25)
+    R ->>+ B: receiving
+    B -->> R: sending
+    B -->>- C: sending
+end
+
+rect rgba(100,10,10,0.25)
+    C ->>+ B: receiving
+    B -->> R: sending
+    B -->>- C: sending
+end
+```
+
 
 ### [Core Feature 3] Ability to Manage Race Course
 ---
@@ -74,6 +99,7 @@ deactivate I
 B -->>- I: return return results
 ```
 
+
 ### [Core Feature 4] Offline Capabilities
 ---
 
@@ -96,8 +122,8 @@ end
 
 ```
 
-### [Core Feature 5] Ability to See Race Results
 
+### [Core Feature 5] Ability to See Race Results
 ---
 
 ```mermaid
@@ -120,5 +146,7 @@ else has RC Connection
 else has No Connection
     Note over R,B: Hold Request
 end
-
 ```
+
+
+_{eof}_
