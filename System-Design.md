@@ -1,5 +1,21 @@
 # System Design
 
+```mermaid
+flowchart TD
+
+    F@{ shape: rect, label: "Racer Mobile Client"}
+    R@{ shape: rect, label: "RC Web Client"}
+    B@{ shape: rect, label: "Backend"}
+    D@{ shape: database, label: "Database"}
+    RD@{ shape: database, label: "RC Database"}
+
+    F <--> B
+    R <--> B
+    RD <--> R
+    F <--> R
+    B <--> D
+```
+
 ## Architecture
 
 
