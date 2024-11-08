@@ -8,12 +8,15 @@ flowchart TD
     B@{ shape: rect, label: "Backend"}
     D@{ shape: database, label: "Database"}
     RD@{ shape: database, label: "RC Database"}
+    FLD@{ shape: database, label: "Local Storage"}
 
     F <--> B
     R <--> B
     RD <--> R
     F <--> R
+    F <--> FLD
     B <--> D
+
 ```
 
 ## Architecture
