@@ -60,6 +60,13 @@ Attribute (a-):
 
 # Branching
 
+### Branch Categories:
+
+- `dev/` Default branch type (where most work is done) 
+- `test/` (NOT TO MERGE WITH NON-`test/` BRANCHES) For any Testing or Experimental code that is for R&D 
+- `workflow/` For Github Workflow & Actions
+- `doc/` For Documentation 
+
 ### Branch Naming
 - (Unless `main`) Branch names' are prefixed with a category, followed by a forward slash `/` (e.x. `dev/`)
 - Branch names are in [(kebab-case)](https://en.wikipedia.org/wiki/Letter_case#Kebab_case)** (e.x. `branch-name`)
