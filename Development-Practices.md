@@ -62,10 +62,12 @@ Attribute (a-):
 
 ### Branch Categories:
 
-- `dev/` Default branch type (where most work is done) 
+- `dev/` Default branch type. For (where most work is done) 
 - `test/` (NOT TO MERGE WITH NON-`test/` BRANCHES) For any Testing or Experimental code that is for R&D 
 - `workflow/` For Github Workflow & Actions
 - `doc/` For Documentation 
+- `hotfix/` For quick fixes
+- `bug/` For proper bug fixes
 
 ### Branch Naming
 - (Unless `main`) Branch names' are prefixed with a category, followed by a forward slash `/` (e.x. `dev/`)
